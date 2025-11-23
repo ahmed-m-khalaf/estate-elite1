@@ -1,0 +1,1 @@
+2%file:///c:/Users/CS/.gemini/GEMINI.md

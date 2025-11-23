@@ -1,0 +1,15 @@
+# Fix Missing index.css
+
+The project build is failing because [src/main.jsx](file:///c:/Users/CS/.gemini/antigravity/scratch/real-estate-app/src/main.jsx) imports `./index.css`, but this file does not exist.
+
+## Proposed Changes
+
+### src
+
+#### [NEW] [index.css](file:///c:/Users/CS/.gemini/antigravity/scratch/real-estate-app/src/index.css)
+- Create a new CSS file with basic reset and global styles to satisfy the import and provide base styling.
+
+## Verification Plan
+
+### Automated Tests
+- Run `npm run build` to verify that the build completes successfully without the "Could not resolve" error.

@@ -1,0 +1,134 @@
+[
+  {
+    "id": 1,
+    "title": "Modern Apartment in Cairo",
+    "type": "apartment",
+    "price": 2500000,
+    "location": "New Cairo, Egypt",
+    "image": "https://images.unsplash.com/photo-1560448204-e02f11c3d0e2?ixlib=rb-4.0.3&auto=format&fit=crop&w=1470&q=80",
+    "beds": 3,
+    "baths": 2,
+    "area": "150m²"
+  },
+  {
+    "id": 2,
+    "title": "Luxury Villa with Pool",
+    "type": "villa",
+    "price": 8500000,
+    "location": "Sheikh Zayed, Egypt",
+    "image": "https://images.unsplash.com/photo-1613490493576-7fde63acd811?ixlib=rb-4.0.3&auto=format&fit=crop&w=1471&q=80",
+    "beds": 5,
+    "baths": 4,
+    "area": "400m²"
+  },
+  {
+    "id": 3,
+    "title": "Cozy Studio in Zamalek",
+    "type": "apartment",
+    "price": 1800000,
+    "location": "Zamalek, Cairo",
+    "image": "https://images.unsplash.com/photo-1502672260266-1c1ef2d93688?ixlib=rb-4.0.3&auto=format&fit=crop&w=1380&q=80",
+    "beds": 1,
+    "baths": 1,
+    "area": "75m²"
+  },
+  {
+    "id": 4,
+    "title": "Spacious 4BR Apartment",
+    "type": "apartment",
+    "price": 3200000,
+    "location": "Maadi, Cairo",
+    "image": "https://images.unsplash.com/photo-1522708323590-d24dbb6b0267?ixlib=rb-4.0.3&auto=format&fit=crop&w=1470&q=80",
+    "beds": 4,
+    "baths": 3,
+    "area": "180m²"
+  },
+  {
+    "id": 5,
+    "title": "Luxury Apartment Downtown",
+    "type": "apartment",
+    "price": 4500000,
+    "location": "Downtown, Cairo",
+    "image": "https://images.unsplash.com/photo-1512918728675-ed5a9ecdebfd?ixlib=rb-4.0.3&auto=format&fit=crop&w=1470&q=80",
+    "beds": 3,
+    "baths": 2,
+    "area": "160m²"
+  },
+  {
+    "id": 6,
+    "title": "Modern 2BR Apartment",
+    "type": "apartment",
+    "price": 2200000,
+    "location": "Heliopolis, Cairo",
+    "image": "https://images.unsplash.com/photo-1484154218962-a197022b5858?ixlib=rb-4.0.3&auto=format&fit=crop&w=1470&q=80",
+    "beds": 2,
+    "baths": 2,
+    "area": "120m²"
+  },
+  {
+    "id": 7,
+    "title": "Elegant Apartment with View",
+    "type": "apartment",
+    "price": 3800000,
+    "location": "New Cairo, Egypt",
+    "image": "https://images.unsplash.com/photo-1505843513577-22bb7d21e455?ixlib=rb-4.0.3&auto=format&fit=crop&w=1470&q=80",
+    "beds": 3,
+    "baths": 2,
+    "area": "170m²"
+  },
+  {
+    "id": 8,
+    "title": "Premium Apartment Complex",
+    "type": "apartment",
+    "price": 5200000,
+    "location": "6th October, Egypt",
+    "image": "https://images.unsplash.com/photo-1556912172-45b7abe8b7e4?ixlib=rb-4.0.3&auto=format&fit=crop&w=1470&q=80",
+    "beds": 4,
+    "baths": 3,
+    "area": "200m²"
+  },
+  {
+    "id": 9,
+    "title": "Beachfront Villa",
+    "type": "villa",
+    "price": 12000000,
+    "location": "North Coast, Egypt",
+    "image": "https://images.unsplash.com/photo-1600596542815-ffad4c1539a9?ixlib=rb-4.0.3&auto=format&fit=crop&w=1470&q=80",
+    "beds": 6,
+    "baths": 5,
+    "area": "500m²"
+  },
+  {
+    "id": 10,
+    "title": "Modern Family Villa",
+    "type": "villa",
+    "price": 9500000,
+    "location": "New Cairo, Egypt",
+    "image": "https://images.unsplash.com/photo-1600585154340-be6161a56a0c?ixlib=rb-4.0.3&auto=format&fit=crop&w=1470&q=80",
+    "beds": 5,
+    "baths": 4,
+    "area": "450m²"
+  },
+  {
+    "id": 11,
+    "title": "Luxury Palace in Dubai Marina",
+    "type": "palace",
+    "price": 25000000,
+    "location": "Dubai, UAE",
+    "image": "https://images.unsplash.com/photo-1613977257363-707ba9348227?ixlib=rb-4.0.3&auto=format&fit=crop&w=1470&q=80",
+    "beds": 8,
+    "baths": 7,
+    "area": "1200m²"
+  },
+  {
+    "id": 12,
+    "title": "Royal Palace Downtown Dubai",
+    "type": "palace",
+    "price": 35000000,
+    "location": "Dubai, UAE",
+    "image": "https://images.unsplash.com/photo-1600607687939-ce8a6c25118c?ixlib=rb-4.0.3&auto=format&fit=crop&w=1470&q=80",
+    "beds": 10,
+    "baths": 8,
+    "area": "1500m²"
+  }
+]
